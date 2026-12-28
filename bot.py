@@ -1,8 +1,8 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, WebAppInfo
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-TOKEN = "TOKEN_JOYI"
-GAME_URL = "https://onrender.com"
+TOKEN = "8787260299:AAFe4qRcY1yvab6RcnDMObbSQZ8ygh4pDOs"
+GAME_URL = "https://telegram-durak-game.onrender.com"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     keyboard = [[InlineKeyboardButton("🃏 Durak o'ynash", web_app=WebAppInfo(url=GAME_URL))]]
