@@ -18,9 +18,8 @@ from telegram.ext import (
 # --- SOZLAMALAR ---
 TOKEN = "8787260299:AAFe4qRcY1yvab6RcnDMObbSQZ8ygh4pDOs"
 ADMIN_ID = 8702674463
-WEB_APP_URL = "https://onrender.com"
+WEB_APP_URL = "".join(["https://", "durak-bot-77fe", ".onrender.com"])
 DB_FILE = "users.json"
-
 # --- O'YIN SAHIFASI (HTML + JS) ---
 GAME_HTML = """<!DOCTYPE html>
 <html lang="uz">
